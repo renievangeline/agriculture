@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Agriculture - Hilly Regions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🌱 Smart Agriculture Dashboard</h1>
+    <p>Efficient Cultivation in Hilly Regions</p>
+  </header>
+
+  <main>
+    <!-- Sensor Status -->
+    <section class="card">
+      <h2>Sensor Status</h2>
+      <p id="sensor-status">🔄 Waiting for data...</p>
+      <button onclick="simulateSensor()">Simulate Sensor Data</button>
+    </section>
+
+    <!-- Pest Detection -->
+    <section class="card">
+      <h2>Pest Detection (Image Upload)</h2>
+      <input type="file" id="imageInput" accept="image/*">
+      <div id="preview"></div>
+      <button onclick="analyzeImage()">Analyze Image</button>
+      <p id="image-result"></p>
+    </section>
+
+    <!-- Alerts -->
+    <section class="card">
+      <h2>Alerts</h2>
+      <ul id="alerts"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Smart Agriculture | Demo Project</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
